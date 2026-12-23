@@ -1,4 +1,3 @@
-
 public class PatternPrinting {
   public static void main(String[] args) {
     int n=4 , m=5 ;
